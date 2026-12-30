@@ -1,0 +1,1 @@
+LABEL=UBUNTU_TOUCH	/	ext4	defaults,noatime,errors=remount-ro	0	1

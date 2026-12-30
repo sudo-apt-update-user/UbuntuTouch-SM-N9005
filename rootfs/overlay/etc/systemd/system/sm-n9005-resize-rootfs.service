@@ -1,0 +1,13 @@
+[Unit]
+Description=Expand Ubuntu Touch ext4 rootfs to full SM-N9005 userdata partition
+DefaultDependencies=no
+After=local-fs.target
+ConditionPathExists=!/var/lib/sm-n9005-rootfs-resized
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh -c 'DEV=$(findmnt -n -o SOURCE / 2>/dev/null || true); [ -b "$DEV" ] && /sbin/resize2fs "$DEV" && touch /var/lib/sm-n9005-rootfs-resized'
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

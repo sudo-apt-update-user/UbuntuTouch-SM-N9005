@@ -1,0 +1,20 @@
+samsung-hlte:
+  Names:
+    - "Samsung Galaxy Note 3"
+    - "Samsung Galaxy Note 3 (SM-N9005)"
+    - "Samsung Galaxy Note 3 LTE"
+    - "samsung,hlte"
+  PrettyName: Samsung Galaxy Note 3 (SM-N9005)
+  DeviceType: phone
+  GridUnit: 21
+  SupportedOrientations:
+    - Portrait
+    - InvertedPortrait
+    - Landscape
+    - InvertedLandscape
+  PrimaryOrientation: Portrait
+  PortraitOrientation: Portrait
+  InvertedPortraitOrientation: InvertedPortrait
+  LandscapeOrientation: Landscape
+  InvertedLandscapeOrientation: InvertedLandscape
+  WebkitDpr: 2

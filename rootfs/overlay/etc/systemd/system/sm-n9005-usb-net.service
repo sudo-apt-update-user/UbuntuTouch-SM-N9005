@@ -1,0 +1,12 @@
+[Unit]
+Description=SM-N9005 USB RNDIS Gadget Networking (172.16.42.1)
+After=local-fs.target systemd-udev-settle.service
+Before=ssh.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/sm-n9005-usb-net.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

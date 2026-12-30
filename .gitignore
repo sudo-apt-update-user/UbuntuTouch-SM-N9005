@@ -1,0 +1,32 @@
+# Build & temporary directories
+out/
+work/
+linux/
+__pycache__/
+*.pyc
+*.o
+*.ko
+*.a
+*.elf
+*.tar
+*.tar.gz
+*.tar.xz
+*.tar.zst
+*.ext4
+rootfs*.img
+userdata*.img
+*.simg
+
+# Never commit proprietary firmware or device dumps
+firmware/
+modem/
+backups/
+dumps/
+*.mbn
+*.mdt
+*.b0*
+*.b1*
+*.b2*
+*.bin
+!prebuilt/*.img
+!prebuilt/*.tar.gz

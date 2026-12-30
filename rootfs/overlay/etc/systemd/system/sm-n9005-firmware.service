@@ -1,0 +1,13 @@
+[Unit]
+Description=Extract SM-N9005 Qualcomm/Broadcom firmware from local eMMC partitions
+DefaultDependencies=no
+After=local-fs.target
+Before=NetworkManager.service bluetooth.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/sm-n9005-extract-firmware.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target
